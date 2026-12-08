@@ -1,4 +1,4 @@
-# 📜 Digital Archive AI Assistant (Chatbot Arsip)
+# Digital Archive AI Assistant (Chatbot Arsip)
 
 **An AI chatbot that lets archive visitors ask questions about digitized archival documents instead of reading them page by page.**
 
@@ -12,13 +12,13 @@ A research prototype built in 2025 as my internship final project at the **Depar
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?logo=xampp&logoColor=white)
 ![PyMuPDF](https://img.shields.io/badge/PDF-PyMuPDF-lightgrey)
 
-🎬 **Demo video & documentation:** [Open on Google Drive](https://drive.google.com/drive/folders/1keCRrCtcncKHn8nOsNIkPPuBJSnDlPp2?usp=drive_link)
+**Demo video & documentation:** [Open on Google Drive](https://drive.google.com/drive/folders/1keCRrCtcncKHn8nOsNIkPPuBJSnDlPp2?usp=drive_link)
 
 ![Chat example](assets/Contoh_Pertanyaan_Tokoh.jpg)
 
 ---
 
-## 📌 Background
+## Background
 
 Visitors to the Central Java Archives are mostly **students and researchers**. Original archives are confidential: visitors pick a document from a catalogue, staff bring it from storage, and the visitor reads it in the reading room. **Photos are not allowed and documents can never leave the building.**
 
@@ -26,7 +26,7 @@ Many archives are long, old, and cover many topics at once. Finding one specific
 
 At the time, the department had started **digitizing its archives by scanning them**. This project uses those digitized documents to research how an AI assistant can **read a document and answer the visitor's questions directly**, so researchers find what they need in seconds instead of hours.
 
-## ✨ Features
+## Features
 
 - **Chat with documents:** ask questions in natural language (Bahasa Indonesia) about one or several documents at once.
 - **Multi-format upload:** PDF, DOCX, and TXT (up to 5 files per upload, 10 MB each).
@@ -37,7 +37,7 @@ At the time, the department had started **digitizing its archives by scanning th
 - **Chat history:** browse, delete one, or clear all past conversations.
 - **Built-in FAQ** and a **responsive layout** for mobile devices.
 
-## 🖼️ Screenshots
+## Screenshots
 
 | Upload documents | Document library |
 |---|---|
@@ -55,12 +55,12 @@ At the time, the department had started **digitizing its archives by scanning th
 |---|
 | ![FAQ](assets/FAQ.jpg) |
 
-## 📰 Featured In
+## Featured In
 
 The project was presented to the Dinas Arpus Jateng team and covered on Kompasiana:
 [**Mahasiswa UNNES Luncurkan E-Magang dan Chatbot Arsip, Mempermudah Pengelolaan Magang dan Arsip pada Dinas Kearsipan dan Perpustakaan Jateng**](https://www.kompasiana.com/julirichy5601/688c2cee34777c62af43ed44/mahasiswa-unnes-luncurkan-e-magang-dan-chatbot-arsip-mempermudah-pengelolaan-magang-dan-arsip-pada-dinas-kearsipan-dan-perpustakaan-jateng) (August 2025)
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -80,7 +80,7 @@ flowchart LR
 3. The prompt is sent to **Llama 3.3 70B** through the **Groq API**.
 4. The answer is shown to the user and saved to the chat history.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -90,7 +90,7 @@ flowchart LR
 | Database | MySQL on XAMPP, SQLAlchemy ORM, PyMySQL |
 | Frontend | HTML, CSS, vanilla JavaScript (responsive) |
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Digital-Archive-AI-Assistant/
@@ -108,7 +108,7 @@ Digital-Archive-AI-Assistant/
 └── assets/             # Screenshots for this README
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -166,7 +166,7 @@ Then open:
 
 > **Note:** This version uses the Groq model `llama-3.3-70b-versatile`, which Groq has since retired. To run it today, replace the model name in `app.py` with a currently available Groq model (for example, `openai/gpt-oss-120b`).
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -179,31 +179,31 @@ Then open:
 | `GET` | `/history` | Recent chat history |
 | `DELETE` | `/history/{id}` · `/history` | Delete one / all history entries |
 
-## 💬 Example Questions
+## Example Questions
 
 - *"Siapa pendiri RC Surakarta?"* (Who founded RC Surakarta?)
 - *"Sebutkan 3 ahli dari luar negeri."* (Name 3 foreign experts.)
 - *"Siapa saja tokoh penting yang ada di dokumen ini?"* (Who are the key figures in this document?)
 - *"Apa kesimpulan dari dokumen ini?"* (What is the conclusion of this document?)
 
-## ⚠️ Current Limitations
+## Current Limitations
 
 This is a research prototype. Known limitations:
 
 - **Context length:** only the first ~8,000 characters of each document are used as context, so very long archives are not fully covered.
 - **Scanned documents:** text is read from the PDF's text layer. Image-only scans without OCR return no text.
 
-## 🗺️ Future Improvements
+## Future Improvements
 
 - [ ] Increase the context limit and add a **RAG pipeline** (chunking + embeddings + vector search) to cover entire long documents
 - [ ] **OCR** (for example, Tesseract) for image-only scans
 - [ ] Show **page references** in answers so researchers can verify the original archive
 - [ ] Support a **local LLM** (for example, via Ollama) as an alternative to the cloud API
 
-## 👤 Author
+## Author
 
 **Dimas Ramadhani**
 Universitas Negeri Semarang (UNNES) · Internship at Dinas Kearsipan dan Perpustakaan Provinsi Jawa Tengah
 
 - GitHub: [@DimasRe](https://github.com/DimasRe)
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/dimas-ramadhani/)
+- LinkedIn: [Dimas Ramadhani](https://www.linkedin.com/in/dimas-ramadhani/)
