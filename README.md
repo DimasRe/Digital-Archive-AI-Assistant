@@ -202,7 +202,7 @@ This is a research prototype. Known limitations:
 
 ## 👤 Author
 
-**[Dimas Ramadhani]**
+**Dimas Ramadhani**
 Universitas Negeri Semarang (UNNES) · Internship at Dinas Kearsipan dan Perpustakaan Provinsi Jawa Tengah
 
 - GitHub: [@DimasRe](https://github.com/DimasRe)
