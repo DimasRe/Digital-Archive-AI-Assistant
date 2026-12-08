@@ -206,4 +206,4 @@ This is a research prototype. Known limitations:
 Universitas Negeri Semarang (UNNES) · Internship at Dinas Kearsipan dan Perpustakaan Provinsi Jawa Tengah
 
 - GitHub: [@DimasRe](https://github.com/DimasRe)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- LinkedIn: [your-linkedin](https://www.linkedin.com/in/dimas-ramadhani/)
